@@ -22,31 +22,7 @@
 
 </div>
 
-👨‍💻 About Me
-python
-class RitikKumar:
-
-    def __init__(self):
-        self.name = "Ritik Kumar"
-        self.role = "Software Developer"
-        self.languages = ["Python", "Java", "Kotlin"]
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Generative AI",
-            "Android Development",
-            "Automation",
-            "Cybersecurity"
-        ]
-        self.current_focus = "Building Intelligent Applications"
-
-    def introduce(self):
-        return "Turning Ideas Into Intelligent Solutions 🚀"
-
-
-me = RitikKumar()
-print(me.introduce())
-
+👨‍💻 About Me :
 🤖 Exploring AI, Machine Learning and Generative AI.
 🐍 Building Python-based intelligent applications.
 🧠 Interested in LLMs, Chatbots and Recommendation Systems.
